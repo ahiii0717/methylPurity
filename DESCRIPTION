@@ -1,0 +1,11 @@
+Package: methylPurity
+Title: Estimate Tumor Purity from DNA Methylation Data
+Version: 0.1.0
+Authors@R: person("shiqi", "yao", email = "2530493100@qq.com", role = c("aut", "cre"))
+Description: This package implements a method to infer tumor purity based on the distribution of differentially methylated CpG sites between tumor and normal samples.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports: stats
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0
